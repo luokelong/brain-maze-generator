@@ -1,5 +1,7 @@
 # Brain Maze Generator
 
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
 > Customize difficulty, corridor style, puzzle pack & themes
 
 Create crisp, solvable, 100% vector printable brain mazes in seconds right from your browser—no design software required. **Brain Maze Generator** transforms an anatomical two-hemisphere brain silhouette into custom puzzle worksheets and display-ready labyrinths with rounded brain-fold corridors, optional multi-puzzle packs, a dedicated Answer Key page, US Letter and A4 support, and four curated print themes.
