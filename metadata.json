@@ -1,0 +1,8 @@
+{
+  "name": "Brain Maze Generator",
+  "description": "Customize difficulty, corridor style, puzzle pack & themes to generate 100% vector printable brain mazes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
